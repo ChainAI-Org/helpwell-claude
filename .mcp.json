@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "helpwell": {
+      "type": "http",
+      "url": "https://app.helpwell.ai/mcp"
+    }
+  }
+}

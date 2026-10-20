@@ -1,0 +1,20 @@
+{
+  "name": "helpwell",
+  "displayName": "HelpWell",
+  "version": "1.0.0",
+  "description": "Triage support tickets, improve your knowledge base, draft help docs, and review SaaS email marketing and onboarding automation with HelpWell.",
+  "author": {
+    "name": "BrandWell",
+    "email": "justin@brandwell.ai",
+    "url": "https://helpwell.ai"
+  },
+  "homepage": "https://helpwell.ai",
+  "repository": "https://github.com/ChainAI-Org/helpwell-claude",
+  "license": "AGPL-3.0-only",
+  "icon": "./assets/helpwell-mark-purple-512.png",
+  "documentationUrl": "https://docs.helpwell.ai",
+  "supportUrl": "https://helpwell.ai/contact/",
+  "privacyPolicyUrl": "https://helpwell.ai/privacy/",
+  "termsOfServiceUrl": "https://helpwell.ai/terms/",
+  "keywords": ["help desk", "customer support", "support ticketing", "live chat support", "knowledge base", "help docs", "email marketing", "email marketing automation", "SaaS onboarding", "marketing automation", "Resend", "Stripe"]
+}
