@@ -36,7 +36,7 @@ The trial covers one user. Email to your customers starts once your plan is acti
 This bundle uses the same remote connector URL as the HelpWell directory connector: https://app.helpwell.ai/mcp.
 
 1. Add the plugin in Claude, then connect HelpWell when prompted.
-2. Sign in to HelpWell Cloud and select the workspace you want Claude to access.
+2. HelpWell opens in your browser. New here? [Create your account](https://app.helpwell.ai/signup?utm_source=claude&utm_medium=plugin&utm_campaign=helpwell-claude&utm_content=connect) and start your trial there. Already have an account? Sign in on the page that opened. Then select the workspace you want Claude to access.
 3. Choose **Read only** for reviews and drafts in chat. Keep the tool areas you need switched on: Support inbox, Help center, Email marketing, or Journeys.
 4. Choose **Read and manage** only when you want Claude to save changes you request. Availability also depends on your HelpWell role and plan.
 
@@ -60,7 +60,7 @@ The plugin connects to one server, HelpWell's hosted connector at `https://app.h
 
 **Pay.** No tool takes a payment, charges a card, issues a refund or changes your HelpWell plan or billing. Billing is read only.
 
-The tools that send or publish to customers (replies, newsletters, journeys, in-app messages, invitations and consent changes) do nothing on the first call: they return a preview, and act only when Claude calls them again with your confirmation. Every change is recorded in the workspace audit log. A **Read only** connection cannot use any of these tools.
+Replies, test emails, newsletter schedules, publishing or resuming a journey, adding someone to a journey, publishing an in-app message, invitations and consent changes do nothing on the first call: they return a preview, and act only when Claude calls them again with your confirmation. Other changes, including publishing an article or changelog entry, deleting or merging items, and changing or removing a teammate, happen on the first call, so check what Claude is about to do before you approve the tool. A few cannot be undone, such as merging duplicate contacts. Every change is recorded in the workspace audit log. A **Read only** connection cannot use any of these tools.
 
 ## Data and actions
 

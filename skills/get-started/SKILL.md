@@ -11,7 +11,7 @@ First find out which of these three applies. Try `get_setup_status`. If HelpWell
 
 HelpWell's tools work only with a HelpWell Cloud account. Give these steps, in this order, because the sign-in is simplest when the trial has already started:
 
-1. Start the trial from this plugin's page in Claude, or from the HelpWell website, and sign up with a work email. Free personal mailboxes are not accepted.
+1. Open the sign-up page, https://app.helpwell.ai/signup?utm_source=claude&utm_medium=plugin&utm_campaign=helpwell-claude&utm_content=get-started, and sign up with a work email. Always give this link, never the sign-in page. Free personal mailboxes are not accepted.
 2. Choose a plan and complete checkout to start the 7-day trial. Billing starts when the 7 days end unless they cancel first in Settings, Billing. The HelpWell website has current prices.
 3. Open the confirmation email and confirm the address.
 4. Come back to Claude, connect HelpWell, choose the workspace and press Allow access.
@@ -22,7 +22,7 @@ Never create the account, accept terms, choose a plan or enter payment details f
 
 ## Has an account, not connected
 
-Ask them to connect HelpWell from this plugin, sign in, choose the workspace, then choose **Read only** or **Read and manage** and the tool areas they want. If the page says to confirm their email or start their trial first, they do that and then connect again.
+Ask them to connect HelpWell from this plugin. If the page opens on sign-up, they choose **Already have an account? Sign in**. Then they choose the workspace, then choose **Read only** or **Read and manage** and the tool areas they want. If the page says to confirm their email or start their trial first, they do that and then connect again.
 
 ## Connected
 
