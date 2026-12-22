@@ -1,7 +1,7 @@
 {
   "name": "helpwell",
-  "displayName": "HelpWell Support and Marketing",
-  "version": "1.2.3",
+  "displayName": "HelpWell",
+  "version": "1.2.4",
   "description": "HelpWell for SaaS teams: an AI help desk, email marketing automation and a complete view of every customer, run from Claude. Triage support tickets and live chat, draft replies from your help docs, see a customer's conversations, product usage, Stripe payments and session replays in one place, build email journeys and personalized newsletters, segment contacts, triage bugs caught by session replay, announce features in-app and write release notes. 15 ready-made workflows. The HelpWell server's tools can also send email and chat replies to your customers, send newsletters and invitations, publish help articles, journeys and in-app messages, delete or remove workspace items, and change teammate access. Session replay is off until a workspace admin turns it on, and HelpWell starts recording only after the admin confirms that the people recorded are told, in the terms they accept or the privacy policy. Sends to customers show a preview and wait for your confirmation. Needs a HelpWell Cloud account, which starts with a 7-day trial.",
   "author": {
     "name": "BrandWell",
