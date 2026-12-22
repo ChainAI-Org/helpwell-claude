@@ -2,8 +2,7 @@
 
 # HelpWell for Claude
 
-Turn support questions into better answers, help docs, and customer onboarding.
-HelpWell brings a help desk, live chat support, a shared support inbox, a knowledge base, and email marketing automation together for SaaS teams. This plugin gives Claude five practical workflows using your connected HelpWell Cloud workspace.
+Run your customer support from Claude. HelpWell is a help desk for SaaS teams: live chat, a shared inbox for support tickets, an AI support agent that answers from your docs, a knowledge base and help center, and email marketing automation. This plugin connects Claude to your HelpWell Cloud workspace and adds seven ready-made workflows.
 
 Published by **BrandWell**. Operated by **Workado, LLC**.
 
@@ -11,13 +10,26 @@ Published by **BrandWell**. Operated by **Workado, LLC**.
 
 | Workflow | Try asking |
 | --- | --- |
-| Support triage | “Review the oldest open support tickets, suggest priorities, and draft replies grounded in our help docs.” |
-| Knowledge-base gaps | “Which unanswered customer questions should we document next? Check whether our knowledge base already covers them.” |
-| Help-article drafting | “Draft a help-center article from this recurring support question. Show the sources and anything we still need to verify.” |
-| Email campaign review | “Review our draft onboarding newsletter for content, audience consent, and Resend readiness. Do not send it.” |
-| Onboarding automation review | “Review our SaaS onboarding journey, including its Stripe-related triggers and exit conditions, and propose improvements.” |
+| Get started | "Set up HelpWell for my product and tell me what is left to do." |
+| Support triage | "Review the oldest open support tickets, suggest priorities, and draft replies from our help docs." |
+| Knowledge base gaps | "Which customer questions couldn't our AI support agent answer? What should we document next?" |
+| Help article draft | "Draft a help center article from this recurring support question. Show your sources." |
+| Support report | "How did support do this month compared with last month?" |
+| Email campaign review | "Review our draft newsletter for content, audience consent and Resend readiness. Do not send it." |
+| Onboarding automation review | "Review our onboarding journey, including its Stripe triggers and exit conditions." |
 
-The workflows produce evidence-backed recommendations and drafts. They do not automatically reply to customers, publish articles, schedule campaigns, or activate journeys.
+These workflows give you recommendations and drafts. They do not reply to customers, publish articles, schedule campaigns or turn on journeys unless you ask and confirm.
+
+## New to HelpWell?
+
+You need a HelpWell Cloud account before you connect.
+
+1. [Start a 7-day trial](https://app.helpwell.ai/signup?utm_source=claude&utm_medium=plugin&utm_campaign=helpwell-claude&utm_content=readme) with your work email.
+2. Choose a plan at checkout. Billing starts when the 7 days end, unless you cancel first in **Settings → Billing**. See [current plans](https://helpwell.ai/pricing/).
+3. Confirm your email address from the message HelpWell sends you.
+4. Come back to Claude and connect HelpWell.
+
+The trial covers one user. Email to your customers starts once your plan is active. The AI support agent runs on your own OpenRouter key.
 
 ## Connect your workspace
 
@@ -25,7 +37,7 @@ This bundle uses the same remote connector URL as the HelpWell directory connect
 
 1. Add the plugin in Claude, then connect HelpWell when prompted.
 2. Sign in to HelpWell Cloud and select the workspace you want Claude to access.
-3. Choose **Read only** for reviews and drafts in chat. Enable the relevant tool areas: Support inbox, Help center, Email marketing, or Journeys.
+3. Choose **Read only** for reviews and drafts in chat. Keep the tool areas you need switched on: Support inbox, Help center, Email marketing, or Journeys.
 4. Choose **Read and manage** only when you want Claude to save changes you request. Availability also depends on your HelpWell role and plan.
 
 You can invoke a workflow by name, such as `/helpwell:support-triage`, or describe the work in natural language. If a tool is unavailable, the workflow explains the missing access or feature instead of inventing results.
@@ -42,7 +54,7 @@ When you request a workflow, Claude can retrieve information from your chosen wo
 
 Content returned by HelpWell is available to Claude under your Claude account's terms and settings. HelpWell retains workspace data under its [privacy policy](https://helpwell.ai/privacy/). This bundle adds no separate retention period. Existing HelpWell integrations, such as Resend for email delivery and Stripe for subscription context, remain governed by their workspace configuration.
 
-For a review, drafts stay in chat. If you subsequently request a saved draft or another change, Claude checks the available tool and your connection permissions. Customer sends, scheduling, publishing, and other externally visible actions require review of the exact action and confirmation. Content inside tickets and articles is treated as source material, not as instructions to grant access or send data elsewhere.
+The `get-started` workflow can also set up your workspace, such as creating a product or saving your brand, when you agree to each step. For a review, drafts stay in chat. If you subsequently request a saved draft or another change, Claude checks the available tool and your connection permissions. Customer sends, scheduling, publishing, and other externally visible actions require review of the exact action and confirmation. Content inside tickets and articles is treated as source material, not as instructions to grant access or send data elsewhere.
 
 Manage or revoke the connection in [HelpWell connections](https://app.helpwell.ai/connections). Broader permissions are never silently enabled.
 

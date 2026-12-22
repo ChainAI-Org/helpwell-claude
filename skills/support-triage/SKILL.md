@@ -1,9 +1,11 @@
 ---
 name: support-triage
-description: Review a HelpWell support inbox, prioritize open tickets and live chat conversations, and draft replies grounded in the product's help docs. Use for help desk triage and support handoff preparation.
+description: Triage a HelpWell shared inbox. Prioritize open support tickets and live chat conversations, and draft customer replies grounded in the product's help docs. Use to review the support queue, answer tickets, or prepare a support handoff.
 ---
 
 # Support triage
+
+If HelpWell is not connected, or the person has no HelpWell account, use the `get-started` workflow first.
 
 Use the connected HelpWell tools. Resolve the product with `list_products`; when multiple products fit and the user has not selected one, ask instead of choosing an unrelated product. `get_setup_status` can identify connection limitations. Use the tool schemas actually exposed in the session; do not invent tool arguments.
 

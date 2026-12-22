@@ -1,9 +1,11 @@
 ---
 name: knowledge-base-gaps
-description: Find and prioritize unanswered HelpWell support questions, check existing knowledge-base coverage, and propose a help-docs backlog. Use when improving self-service support or reviewing knowledge gaps.
+description: Find the customer questions HelpWell's AI support agent could not answer, check what the knowledge base already covers, and rank which help articles to write next. Use to improve self-service support or plan a help docs backlog.
 ---
 
 # Knowledge-base gaps
+
+If HelpWell is not connected, or the person has no HelpWell account, use the `get-started` workflow first.
 
 Resolve the requested product with `list_products`. If the product is ambiguous, ask which one. Use the exposed tool schemas and only records from the connected workspace.
 

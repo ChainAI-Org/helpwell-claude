@@ -1,8 +1,8 @@
 {
   "name": "helpwell",
   "displayName": "HelpWell",
-  "version": "1.0.0",
-  "description": "Triage support tickets, improve your knowledge base, draft help docs, and review SaaS email marketing and onboarding automation with HelpWell.",
+  "version": "1.1.0",
+  "description": "Run your help desk from Claude with HelpWell. Triage support tickets and live chat in a shared inbox, draft replies from your help docs, find the questions your AI support agent couldn't answer, write knowledge base articles, read support reports, and review newsletters and onboarding emails before they send. For SaaS teams. Needs a HelpWell Cloud account, which starts with a 7-day trial.",
   "author": {
     "name": "BrandWell",
     "email": "justin@brandwell.ai",
@@ -16,5 +16,5 @@
   "supportUrl": "https://helpwell.ai/contact/",
   "privacyPolicyUrl": "https://helpwell.ai/privacy/",
   "termsOfServiceUrl": "https://helpwell.ai/terms/",
-  "keywords": ["help desk", "customer support", "support ticketing", "live chat support", "knowledge base", "help docs", "email marketing", "email marketing automation", "SaaS onboarding", "marketing automation", "Resend", "Stripe"]
+  "keywords": ["help desk", "customer support", "customer service", "support tickets", "ticketing", "shared inbox", "live chat", "AI support agent", "chatbot", "knowledge base", "help center", "help docs", "email marketing", "newsletters", "customer onboarding", "marketing automation", "SaaS"]
 }

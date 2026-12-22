@@ -1,9 +1,11 @@
 ---
 name: email-campaign-review
-description: Review HelpWell newsletter and SaaS email marketing drafts for content, audience consent, sending readiness, and Resend setup without scheduling or sending the campaign.
+description: Review a HelpWell newsletter or email marketing draft for content, audience consent, links, sending readiness and Resend setup, without scheduling or sending it. Use before an email campaign goes out.
 ---
 
 # Email campaign review
+
+If HelpWell is not connected, or the person has no HelpWell account, use the `get-started` workflow first.
 
 Use the connected HelpWell workspace and current tool schemas. Discover the requested campaign using `list_newsletters` and read it with `get_newsletter`; if several match, ask which one to review. Do not choose an unrelated campaign because it is first.
 

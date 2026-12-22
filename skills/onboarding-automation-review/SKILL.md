@@ -1,9 +1,11 @@
 ---
 name: onboarding-automation-review
-description: Review HelpWell SaaS onboarding journeys and marketing automation, including email steps, event triggers, Stripe subscription context, exit conditions, and consent safeguards.
+description: Review a HelpWell customer onboarding journey or marketing automation, including its email steps, event triggers, Stripe subscription context, exit conditions and consent safeguards. Use to check trial, onboarding, failed payment or win-back sequences.
 ---
 
 # Onboarding automation review
+
+If HelpWell is not connected, or the person has no HelpWell account, use the `get-started` workflow first.
 
 Resolve the user's intended journey with `list_journeys`, then inspect it using `get_journey`. Distinguish its live definition from an unpublished draft. Read referenced emails with the available newsletter tools and consult `get_consent_settings` and `get_email_setup` when email steps depend on them. Use current tool schemas; do not assume an event or field exists.
 

@@ -1,9 +1,11 @@
 ---
 name: help-article-draft
-description: Draft or improve a HelpWell knowledge-base article from recurring customer questions, support conversations, and existing help docs, with verified steps and source references.
+description: Draft or improve a HelpWell knowledge base article from customer questions, support tickets and existing help docs, with verified steps and sources. Use to write a help center article, FAQ or how-to guide.
 ---
 
 # Help-article draft
+
+If HelpWell is not connected, or the person has no HelpWell account, use the `get-started` workflow first.
 
 Identify the intended product with `list_products` and the question the article must answer. Ask only for details that materially change the answer. Read the supplied conversation with `get_conversation` or inspect `list_gaps` when relevant; reading a conversation marks its notifications read. Use `search_articles` and `read_article` to avoid duplicates and ground the draft in current published guidance.
 
