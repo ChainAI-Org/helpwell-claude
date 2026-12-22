@@ -23,4 +23,6 @@ Report in plain words:
 3. Whether it was a bug, a confusing screen or expected behaviour, marked as your reading when the data cannot prove it.
 4. What to do: a reply for the customer, an issue (`create_issue`, or the existing one from `list_issues`), or a help article. Give the session links so the team can watch the moments you cite.
 
+Before recording starts, HelpWell has a workspace admin confirm that their terms or privacy policy says so. If someone asks to turn recording on, say they need that wording in place first, and that the settings page has a sample for their legal team to review.
+
 Recordings can contain personal data. Quote only what is needed, and never copy typed values, payment details or anything hidden in recordings into issues or replies. This workflow only reads; creating an issue or replying is a separate step the person asks for.

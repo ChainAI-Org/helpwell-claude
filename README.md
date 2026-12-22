@@ -87,6 +87,12 @@ The plugin connects to one server, HelpWell's hosted connector at `https://app.h
 
 Replies, test emails, newsletter schedules, publishing or resuming a journey, adding someone to a journey, publishing an in-app message, invitations and consent changes do nothing on the first call: they return a preview, and act only when Claude calls them again with your confirmation. Other changes, including publishing an article or changelog entry, deleting or merging items, and changing or removing a teammate, happen on the first call, so check what Claude is about to do before you approve the tool. A few cannot be undone, such as merging duplicate contacts. Every change is recorded in the workspace audit log. A **Read only** connection cannot use any of these tools.
 
+## Session replay: how recorded people are told
+
+HelpWell's session replay can record how people use a HelpWell customer's website or app. It is off until an owner or admin of the workspace turns it on. Before recording starts, HelpWell shows wording for the sign-up terms and the privacy policy, and the admin must confirm that the people recorded are told there. HelpWell asks again before recording more people.
+
+Passwords and payment card details are never recorded, admins can hide everything people type, and recordings are deleted after 30 days. This plugin records no one and cannot turn recording on: it reads summaries of sessions that the workspace already recorded.
+
 ## Data and actions
 
 The package contains Markdown workflows, connection metadata, and the HelpWell logomark. It contains no executable scripts, hooks, background tasks, credentials, analytics, or independent data store. It makes no additional direct service connections beyond the declared HelpWell connector.

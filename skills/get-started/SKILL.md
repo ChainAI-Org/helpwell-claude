@@ -36,7 +36,7 @@ Use `get_setup_status` and work from what it returns, not from memory. The goal 
    - **Chat widget and contacts from the app:** `get_widget_install` gives the script tag and the server code that signs signed-in users, so each visitor becomes a known contact with the fields and events your app sends. Offer to add it to their code if they have their repository open; the identity secret is only shown in the app (page install).
    - **Stripe:** `settings_link` page stripe. Customers, plans, subscriptions and payments then appear on each contact and can start journeys.
    - **Email:** `settings_link` page email for the Resend key, then the email setup tools add the sending domain and show the exact DNS records. Support replies and the support inbox come next.
-   - **Session replay:** `get_session_replay_settings` shows whether visits are recorded; `settings_link` page replays changes who is recorded and what is hidden.
+   - **Session replay:** `get_session_replay_settings` shows whether visits are recorded; `settings_link` page replays changes who is recorded and what is hidden. Before recording starts, an admin confirms there that the people recorded are told, in the sign-up terms or privacy policy; the page has sample wording.
    - **Help center address and Slack:** `settings_link` pages domains and slack.
 3. For a step a tool can do, say what will change and do it when the person agrees.
 4. For a step that needs an API key or an approval, use `settings_link` and let the person paste or approve it there. Never accept a key in the chat. Every page in HelpWell also has ready-made instructions for an AI agent, so a coding agent can do the code side of a step.
