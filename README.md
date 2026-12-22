@@ -1,4 +1,4 @@
-![HelpWell](./assets/helpwell-mark-purple-512.png)
+![HelpWell](./.claude-plugin/icon.png)
 
 # HelpWell for Claude
 
@@ -45,6 +45,22 @@ You can invoke a workflow by name, such as `/helpwell:support-triage`, or descri
 This hosted plugin requires a HelpWell Cloud account. The separate [open-source HelpWell project](https://github.com/ChainAI-Org/HelpWell) can run on your own infrastructure without a HelpWell Cloud account. This bundle does not install or connect to a self-hosted server.
 
 Email marketing software features require an eligible HelpWell plan and your workspace's Resend integration. Reviews can examine existing Stripe integration information when available; the plugin does not create charges, transfer money, or modify billing. Provider credentials belong in HelpWell settings, never in a chat or plugin file.
+
+## What the HelpWell server's tools can do
+
+The plugin connects to one server, HelpWell's hosted connector at `https://app.helpwell.ai/mcp`. Most of its tools only read. With **Read and manage** access, some tools take actions that reach people or remove things. In plain words:
+
+**Send.** Tools can send a reply to a customer in a conversation (by chat or email), send test emails and test newsletters to an address you give, schedule a newsletter to your contacts, resume paused marketing email, start a contact on a journey, send a test of an in-app message, and email a teammate an invitation or a new copy of it. A newsletter or journey that is live sends email to your contacts.
+
+**Publish.** Tools can publish help center articles, collections, redirects and changelog entries, publish a journey, publish an in-app message (shown to visitors on your site or app), approve suggested updates to articles and agent training, and add issues to a public roadmap. Changes to your brand, widget, help center settings and help center domains show to your visitors.
+
+**Delete or remove.** Tools can delete saved replies, email templates, issues, changelog entries, journeys, in-app messages and filtered external mail; move a conversation to the trash; archive an article; cancel a scheduled newsletter; stop a contact's journey run; discard a journey draft or a suggested update; remove a help center domain, a mail domain or a redirect; disconnect Resend; and merge duplicate contacts, conversations or issues into one.
+
+**Change access.** Tools can invite a teammate, resend or revoke an invitation, change a teammate's role, and remove a teammate from the workspace. They can also change a contact's marketing consent and unblock a blocked sender.
+
+**Pay.** No tool takes a payment, charges a card, issues a refund or changes your HelpWell plan or billing. Billing is read only.
+
+The tools that send or publish to customers (replies, newsletters, journeys, in-app messages, invitations and consent changes) do nothing on the first call: they return a preview, and act only when Claude calls them again with your confirmation. Every change is recorded in the workspace audit log. A **Read only** connection cannot use any of these tools.
 
 ## Data and actions
 

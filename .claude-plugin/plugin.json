@@ -1,8 +1,8 @@
 {
   "name": "helpwell",
   "displayName": "HelpWell",
-  "version": "1.1.0",
-  "description": "Run your help desk from Claude with HelpWell. Triage support tickets and live chat in a shared inbox, draft replies from your help docs, find the questions your AI support agent couldn't answer, write knowledge base articles, read support reports, and review newsletters and onboarding emails before they send. For SaaS teams. Needs a HelpWell Cloud account, which starts with a 7-day trial.",
+  "version": "1.2.0",
+  "description": "Run your help desk from Claude with HelpWell. Triage support tickets and live chat in a shared inbox, draft replies from your help docs, find the questions your AI support agent couldn't answer, write knowledge base articles, read support reports, and review newsletters and onboarding emails before they send. For SaaS teams. The HelpWell server's tools can also send email and chat replies to your customers, send newsletters and invitations, publish help articles, journeys and in-app messages, delete or remove workspace items, and change teammate access, each only when you ask and confirm. Needs a HelpWell Cloud account, which starts with a 7-day trial.",
   "author": {
     "name": "BrandWell",
     "email": "justin@brandwell.ai",
@@ -11,10 +11,28 @@
   "homepage": "https://helpwell.ai",
   "repository": "https://github.com/ChainAI-Org/helpwell-claude",
   "license": "AGPL-3.0-only",
-  "icon": "./assets/helpwell-mark-purple-512.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.helpwell.ai",
   "supportUrl": "https://helpwell.ai/contact/",
   "privacyPolicyUrl": "https://helpwell.ai/privacy/",
   "termsOfServiceUrl": "https://helpwell.ai/terms/",
-  "keywords": ["help desk", "customer support", "customer service", "support tickets", "ticketing", "shared inbox", "live chat", "AI support agent", "chatbot", "knowledge base", "help center", "help docs", "email marketing", "newsletters", "customer onboarding", "marketing automation", "SaaS"]
+  "keywords": [
+    "help desk",
+    "customer support",
+    "customer service",
+    "support tickets",
+    "ticketing",
+    "shared inbox",
+    "live chat",
+    "AI support agent",
+    "chatbot",
+    "knowledge base",
+    "help center",
+    "help docs",
+    "email marketing",
+    "newsletters",
+    "customer onboarding",
+    "marketing automation",
+    "SaaS"
+  ]
 }
