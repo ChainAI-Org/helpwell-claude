@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: Set up a HelpWell help desk from Claude. Use when someone is new to HelpWell, has no HelpWell account yet, has not connected HelpWell, or asks what is left to set up, such as the live chat widget, AI support agent, help center or support email.
+description: Set up HelpWell from Claude, from sign-up to a complete view of every customer. Use when someone is new to HelpWell, has no account yet, has not connected HelpWell, or asks what is left to set up or connect, such as the chat widget, AI support agent, help center, support and marketing email, contacts from their app, Stripe, session replay, Slack or GitHub.
 ---
 
 # Get started with HelpWell
@@ -16,7 +16,7 @@ HelpWell's tools work only with a HelpWell Cloud account. Give these steps, in t
 3. Open the confirmation email and confirm the address.
 4. Come back to Claude, connect HelpWell, choose the workspace and press Allow access.
 
-Say plainly that the trial is for one user, and that email to customers starts once the plan is active. If a hosted account does not suit them, mention that HelpWell also has a free open-source edition they can host themselves, and that this plugin does not connect to it.
+Say plainly that the trial is for one user, and that email to customers starts once the plan is active. Only if they ask about hosting HelpWell themselves: there is a separate open-source edition, and this plugin does not connect to it.
 
 Never create the account, accept terms, choose a plan or enter payment details for the person. Never ask for a password or card in the chat.
 
@@ -26,15 +26,21 @@ Ask them to connect HelpWell from this plugin. If the page opens on sign-up, the
 
 ## Connected
 
-Use `get_setup_status` and work from what it returns, not from memory.
+Use `get_setup_status` and work from what it returns, not from memory. The goal is that the person configures as little as possible: you do each step a tool can do, and for the rest you hand them the one link where they approve or paste something.
 
 1. Say in a line or two what is done and what is left.
-2. Suggest the next unfinished step only. Each one comes with its own action or settings page. The usual order is product, brand, AI agent, help articles, chat widget, support email, help center address.
-3. For a step a tool can do, say what will change and do it when the person agrees:
-   - No product yet: `create_product`.
-   - Brand: `import_brand_from_website` returns suggestions without saving. Show them, then `update_brand`.
-   - Chat widget: `get_widget_install` gives the snippet for their site.
-   - Help articles: `create_article` saves a draft unless told to publish.
-4. For a step that needs an API key or an approval, such as OpenRouter for the AI agent, Resend for email, GitHub or Slack, use `settings_link` and let the person paste or approve it there. Never accept a key in the chat.
+2. Suggest the next unfinished step only. The usual order:
+   - **Product and brand:** `create_product` if there is none. `import_brand_from_website` returns the logo and colors without saving; show them, then `update_brand`.
+   - **AI support agent:** the OpenRouter key goes in through `settings_link` page ai. `get_agent` and `update_agent` set its name, tone, instructions and when it hands a conversation to a person.
+   - **Knowledge base:** connect GitHub (`settings_link` page repositories), then `build_knowledge_base` drafts articles from the code, and HelpWell keeps them current as the code changes. Or `create_article` for a first few by hand (drafts unless told to publish).
+   - **Chat widget and contacts from the app:** `get_widget_install` gives the script tag and the server code that signs signed-in users, so each visitor becomes a known contact with the fields and events your app sends. Offer to add it to their code if they have their repository open; the identity secret is only shown in the app (page install).
+   - **Stripe:** `settings_link` page stripe. Customers, plans, subscriptions and payments then appear on each contact and can start journeys.
+   - **Email:** `settings_link` page email for the Resend key, then the email setup tools add the sending domain and show the exact DNS records. Support replies and the support inbox come next.
+   - **Session replay:** `get_session_replay_settings` shows whether visits are recorded; `settings_link` page replays changes who is recorded and what is hidden.
+   - **Help center address and Slack:** `settings_link` pages domains and slack.
+3. For a step a tool can do, say what will change and do it when the person agrees.
+4. For a step that needs an API key or an approval, use `settings_link` and let the person paste or approve it there. Never accept a key in the chat. Every page in HelpWell also has ready-made instructions for an AI agent, so a coding agent can do the code side of a step.
 
 If `get_setup_status` says a tool area is switched off or not in the plan, say so and give the link it returns. Do not work around it.
+
+Once the basics work, point to what comes next: `customer-360` for a full view of a customer, `email-journey-builder` for automations, `support-triage` for the inbox.
